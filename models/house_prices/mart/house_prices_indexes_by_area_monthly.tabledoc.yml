@@ -1,0 +1,74 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title:
+  ja: 米国の全国と地方の住宅価格指数（月次）
+  en: Monthly house price indexes for the United States and census divisions
+description:
+  ja: |-
+    米国の全国と 9 つの地方の、月ごとの住宅価格指数です。購入の価格だけから作られ、1991 年 1 月を 100 とします。1 行が 1 地域の 1 か月です。
+
+    - 前の月と比べるときは、季節調整した指数を使ってください
+    - 過去の値も、公表のたびに改定されます
+  en: |-
+    Monthly house price indexes for the United States and its nine census divisions. They use sales prices only, and January 1991 is 100. One row is one month for one area.
+
+    - Use the seasonally adjusted index to compare a month with the previous month
+    - Past values are revised with each release
+primary_key:
+- area_level
+- area_code
+- period_start_date
+sources:
+- hpi
+columns:
+- name: area_level
+  title:
+    ja: 地域の種類
+    en: Kind of area
+  description:
+    ja: nation は全国、census_division は 9 つの地方
+    en: nation or census_division (nine groups of states)
+  dimension: categorical
+- name: area_code
+  title:
+    ja: 地域コード
+    en: Area code
+  description:
+    ja: 全国は US。地方は配布元のコードで、例は DV_PAC
+    en: US for the nation. The source code for census divisions, such as DV_PAC
+- name: area_name
+  title:
+    ja: 地域名
+    en: Area name
+  description:
+    ja: 英語
+    en: In English
+- name: year
+  title:
+    ja: 年
+    en: Year
+- name: month
+  title:
+    ja: 月
+    en: Month
+- name: period_start_date
+  title:
+    ja: 月の初日
+    en: First day of the month
+- name: price_index
+  title:
+    ja: 価格指数
+    en: Price index
+  description:
+    ja: 季節調整前
+    en: Not seasonally adjusted
+- name: price_index_seasonally_adjusted
+  title:
+    ja: 季節調整した価格指数
+    en: Seasonally adjusted price index
+- name: source_url
+  title:
+    ja: 出典 URL
+    en: Source URL
+  description:
+    ja: この行の値が入っている配布元のファイル
+    en: File at the source that holds the value
