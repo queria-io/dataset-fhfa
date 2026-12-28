@@ -13,18 +13,28 @@ description:
 
     Source: FHFA HPI® (Federal Housing Finance Agency). The indexes are the published values. This dataset is not produced or endorsed by FHFA.
 topics:
-  - 米国
-  - アメリカ
-  - 住宅価格
-  - 不動産
-  - 価格指数
-  - 地価
-  - 郡
-  - 都市圏
-  - United States
-  - house prices
-  - real estate
-  - census tract
+  ja:
+    - 米国
+    - アメリカ
+    - 住宅価格
+    - 不動産
+    - 価格指数
+    - 地価
+    - 郡
+    - 都市圏
+    - United States
+    - house prices
+    - real estate
+    - census tract
+  en:
+    - United States
+    - house prices
+    - real estate
+    - price index
+    - land prices
+    - counties
+    - metropolitan areas
+    - census tract
 synonyms:
   - FHFA
   - House Price Index
