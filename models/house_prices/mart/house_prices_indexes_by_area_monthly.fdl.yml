@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: house_prices.indexes_by_area_monthly
 title:
   ja: 米国の全国と地方の住宅価格指数（月次）
   en: Monthly house price indexes for the United States and census divisions
