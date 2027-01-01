@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: house_prices.indexes_by_area_quarterly
 title:
   ja: 米国の州・都市圏などの住宅価格指数（四半期）
   en: Quarterly house price indexes for states and metropolitan areas
